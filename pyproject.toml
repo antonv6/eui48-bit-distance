@@ -89,7 +89,7 @@ skip_install = true
 commands = [["python", "--version"]]
 
 [tool.tox.env_base.test]
-factors = [["3.14", "3.13", "3.12", "3.11", "pypy3.11"]]
+factors = [["3.15", "3.14", "3.13", "3.12", "3.11", "pypy3.11"]]
 dependency_groups = ["test"]
 commands = [["pytest", {replace = "posargs", default = ["tests/test_lib.py"], extend = true}]]
 labels = ["test"]
