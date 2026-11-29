@@ -7,13 +7,12 @@ authors = [
 ]
 license = "Apache-2.0"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -89,7 +88,7 @@ skip_install = true
 commands = [["python", "--version"]]
 
 [tool.tox.env_base.test]
-factors = [["3.14", "3.13", "3.12", "3.11", "3.10", "pypy3.11", "pypy3.10"]]
+factors = [["3.14", "3.13", "3.12", "3.11", "pypy3.11"]]
 dependency_groups = ["test"]
 commands = [["pytest", {replace = "posargs", default = ["tests/test_lib.py"], extend = true}]]
 labels = ["test"]
