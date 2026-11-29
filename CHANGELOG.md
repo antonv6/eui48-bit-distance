@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.1 - 2026-11-29
+
+Support Python 3.15.
+
+Run tests on CI on freethreaded Python too (no threading speedups in the code).
+
+Formally drop support for Python 3.10.
+
+
 ## 0.6.0 - 2026-08-18
 
 Support converting to `bytes` and parsing from `bytes`.
