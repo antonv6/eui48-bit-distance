@@ -30,6 +30,7 @@ exclude_patterns = ['_build']
 language = 'en'
 
 linkcheck_anchors = True
+linkcheck_ignore = [r'https://app\.codspeed\.io/antonv6/eui48-bit-distance']
 
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
